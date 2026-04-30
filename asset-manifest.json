@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/smart-car-project/static/css/main.81fd5128.css",
+    "main.js": "/smart-car-project/static/js/main.e9207339.js",
+    "static/js/453.825386d9.chunk.js": "/smart-car-project/static/js/453.825386d9.chunk.js",
+    "index.html": "/smart-car-project/index.html",
+    "main.81fd5128.css.map": "/smart-car-project/static/css/main.81fd5128.css.map",
+    "main.e9207339.js.map": "/smart-car-project/static/js/main.e9207339.js.map",
+    "453.825386d9.chunk.js.map": "/smart-car-project/static/js/453.825386d9.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.81fd5128.css",
+    "static/js/main.e9207339.js"
+  ]
+}
